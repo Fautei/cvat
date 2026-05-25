@@ -1,5 +1,5 @@
 metadata:
-  name: onnx-wongkinyiu-yolov7
+  name: onnx-fautei-yolo26
   namespace: cvat
   annotations:
     name: YOLO 26
