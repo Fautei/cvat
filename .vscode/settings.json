@@ -38,5 +38,12 @@
     "python.testing.cwd": "${workspaceFolder}/tests",
     "cSpell.words": [
         "crowdsourcing"
+    ],
+    "ROS2.distro": "kilted",
+    "python.autoComplete.extraPaths": [
+        "/opt/ros/kilted/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/opt/ros/kilted/lib/python3.12/site-packages"
     ]
 }
