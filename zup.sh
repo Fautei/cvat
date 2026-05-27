@@ -52,8 +52,7 @@ CVAT_HOST="$CVAT_HOST" docker compose \
     -f docker-compose.yml \
     -f docker-compose.dev.yml \
     -f components/serverless/docker-compose.serverless.yml \
-    -f components/serverless/docker-compose.serverless.override.yml \
-    up -d --force-recreate --build
+    up -d --build
 
 # Wait for nuclio to be ready
 echo "[2/3] Waiting for Nuclio to be ready..."
