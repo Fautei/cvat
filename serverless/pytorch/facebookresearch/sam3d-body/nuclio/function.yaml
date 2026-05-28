@@ -1,0 +1,92 @@
+# Copyright (C) CVAT.ai Corporation
+#
+# SPDX-License-Identifier: MIT
+
+metadata:
+  name: pth-facebookresearch-sam3d-body-vit-h
+  namespace: cvat
+  annotations:
+    name: Sam3d Body
+    type: detector
+    spec: |
+      [
+        {
+          "name": "body",
+          "type": "skeleton",
+          "svg": "<line x1=\"54.25419998168945\" y1=\"7.804621696472168\" x2=\"51.2289924621582\" y2=\"7.636554718017578\" data-type=\"edge\" data-node-from=\"4\" data-node-to=\"2\"></line>\n<line x1=\"47.195377349853516\" y1=\"7.636554718017578\" x2=\"44.170169830322266\" y2=\"7.804621696472168\" data-type=\"edge\" data-node-from=\"3\" data-node-to=\"5\"></line>\n<line x1=\"48.87604904174805\" y1=\"9.485294342041016\" x2=\"47.195377349853516\" y2=\"7.636554718017578\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"3\"></line>\n<line x1=\"48.87604904174805\" y1=\"9.485294342041016\" x2=\"51.2289924621582\" y2=\"7.636554718017578\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"2\"></line>\n<line x1=\"60.80882263183594\" y1=\"19.90546226501465\" x2=\"48.87604904174805\" y2=\"9.485294342041016\" data-type=\"edge\" data-node-from=\"6\" data-node-to=\"1\"></line>\n<line x1=\"63.83403396606445\" y1=\"34.023109436035156\" x2=\"60.80882263183594\" y2=\"19.90546226501465\" data-type=\"edge\" data-node-from=\"8\" data-node-to=\"6\"></line>\n<line x1=\"66.85924530029297\" y1=\"47.132354736328125\" x2=\"63.83403396606445\" y2=\"34.023109436035156\" data-type=\"edge\" data-node-from=\"10\" data-node-to=\"8\"></line>\n<line x1=\"58.119747161865234\" y1=\"71.16596984863281\" x2=\"57.78361511230469\" y2=\"87.97268676757812\" data-type=\"edge\" data-node-from=\"14\" data-node-to=\"16\"></line>\n<line x1=\"57.11134338378906\" y1=\"49.65336227416992\" x2=\"58.119747161865234\" y2=\"71.16596984863281\" data-type=\"edge\" data-node-from=\"12\" data-node-to=\"14\"></line>\n<line x1=\"48.87604904174805\" y1=\"9.485294342041016\" x2=\"57.11134338378906\" y2=\"49.65336227416992\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"12\"></line>\n<line x1=\"44.00210189819336\" y1=\"50.157562255859375\" x2=\"48.87604904174805\" y2=\"9.485294342041016\" data-type=\"edge\" data-node-from=\"13\" data-node-to=\"1\"></line>\n<line x1=\"44.338233947753906\" y1=\"70.6617660522461\" x2=\"44.00210189819336\" y2=\"50.157562255859375\" data-type=\"edge\" data-node-from=\"15\" data-node-to=\"13\"></line>\n<line x1=\"46.186973571777344\" y1=\"92.51050567626953\" x2=\"44.338233947753906\" y2=\"70.6617660522461\" data-type=\"edge\" data-node-from=\"17\" data-node-to=\"15\"></line>\n<line x1=\"35.93487548828125\" y1=\"34.35924530029297\" x2=\"33.918067932128906\" y2=\"47.46848678588867\" data-type=\"edge\" data-node-from=\"9\" data-node-to=\"11\"></line>\n<line x1=\"37.78361511230469\" y1=\"20.409664154052734\" x2=\"35.93487548828125\" y2=\"34.35924530029297\" data-type=\"edge\" data-node-from=\"7\" data-node-to=\"9\"></line>\n<line x1=\"48.87604904174805\" y1=\"9.485294342041016\" x2=\"37.78361511230469\" y2=\"20.409664154052734\" data-type=\"edge\" data-node-from=\"1\" data-node-to=\"7\"></line>\n<circle r=\"0.75\" cx=\"48.87604904174805\" cy=\"9.485294342041016\" data-type=\"element node\" data-element-id=\"1\" data-node-id=\"1\" data-label-name=\"1\"></circle>\n<circle r=\"0.75\" cx=\"51.2289924621582\" cy=\"7.636554718017578\" data-type=\"element node\" data-element-id=\"2\" data-node-id=\"2\" data-label-name=\"2\"></circle>\n<circle r=\"0.75\" cx=\"47.195377349853516\" cy=\"7.636554718017578\" data-type=\"element node\" data-element-id=\"3\" data-node-id=\"3\" data-label-name=\"3\"></circle>\n<circle r=\"0.75\" cx=\"54.25419998168945\" cy=\"7.804621696472168\" data-type=\"element node\" data-element-id=\"4\" data-node-id=\"4\" data-label-name=\"4\"></circle>\n<circle r=\"0.75\" cx=\"44.170169830322266\" cy=\"7.804621696472168\" data-type=\"element node\" data-element-id=\"5\" data-node-id=\"5\" data-label-name=\"5\"></circle>\n<circle r=\"0.75\" cx=\"60.80882263183594\" cy=\"19.90546226501465\" data-type=\"element node\" data-element-id=\"6\" data-node-id=\"6\" data-label-name=\"6\"></circle>\n<circle r=\"0.75\" cx=\"37.78361511230469\" cy=\"20.409664154052734\" data-type=\"element node\" data-element-id=\"7\" data-node-id=\"7\" data-label-name=\"7\"></circle>\n<circle r=\"0.75\" cx=\"63.83403396606445\" cy=\"34.023109436035156\" data-type=\"element node\" data-element-id=\"8\" data-node-id=\"8\" data-label-name=\"8\"></circle>\n<circle r=\"0.75\" cx=\"35.93487548828125\" cy=\"34.35924530029297\" data-type=\"element node\" data-element-id=\"9\" data-node-id=\"9\" data-label-name=\"9\"></circle>\n<circle r=\"0.75\" cx=\"66.85924530029297\" cy=\"47.132354736328125\" data-type=\"element node\" data-element-id=\"10\" data-node-id=\"10\" data-label-name=\"10\"></circle>\n<circle r=\"0.75\" cx=\"33.918067932128906\" cy=\"47.46848678588867\" data-type=\"element node\" data-element-id=\"11\" data-node-id=\"11\" data-label-name=\"11\"></circle>\n<circle r=\"0.75\" cx=\"57.11134338378906\" cy=\"49.65336227416992\" data-type=\"element node\" data-element-id=\"12\" data-node-id=\"12\" data-label-name=\"12\"></circle>\n<circle r=\"0.75\" cx=\"44.00210189819336\" cy=\"50.157562255859375\" data-type=\"element node\" data-element-id=\"13\" data-node-id=\"13\" data-label-name=\"13\"></circle>\n<circle r=\"0.75\" cx=\"58.119747161865234\" cy=\"71.16596984863281\" data-type=\"element node\" data-element-id=\"14\" data-node-id=\"14\" data-label-name=\"14\"></circle>\n<circle r=\"0.75\" cx=\"44.338233947753906\" cy=\"70.6617660522461\" data-type=\"element node\" data-element-id=\"15\" data-node-id=\"15\" data-label-name=\"15\"></circle>\n<circle r=\"0.75\" cx=\"57.78361511230469\" cy=\"87.97268676757812\" data-type=\"element node\" data-element-id=\"16\" data-node-id=\"16\" data-label-name=\"16\"></circle>\n<circle r=\"0.75\" cx=\"46.186973571777344\" cy=\"92.51050567626953\" data-type=\"element node\" data-element-id=\"17\" data-node-id=\"17\" data-label-name=\"17\"></circle>",
+          "sublabels": [
+              { "id": 0, "name": "1", "type": "points" },
+              { "id": 1, "name": "2", "type": "points" },
+              { "id": 2, "name": "3", "type": "points" },
+              { "id": 3, "name": "4", "type": "points" },
+              { "id": 4, "name": "5", "type": "points" },
+              { "id": 5, "name": "6", "type": "points" },
+              { "id": 6, "name": "7", "type": "points" },
+              { "id": 7, "name": "8", "type": "points" },
+              { "id": 8, "name": "9", "type": "points" },
+              { "id": 9, "name": "10", "type": "points" },
+              { "id": 10, "name": "11", "type": "points" },
+              { "id": 11, "name": "12", "type": "points" },
+              { "id": 12, "name": "13", "type": "points" },
+              { "id": 13, "name": "14", "type": "points" },
+              { "id": 14, "name": "15", "type": "points" },
+              { "id": 15, "name": "16", "type": "points" },
+              { "id": 16, "name": "17", "type": "points" }
+          ]
+        }
+      ]
+
+spec:
+  description: Sam3d Body vit-h
+  runtime: 'python:3.10'
+  handler: main:handler
+  eventTimeout: 300s
+
+  env:
+  - name: PYTHONPATH
+    value: /opt/nuclio/sam3dbody
+
+  build:
+    image: cvat.pth.facebookresearch.sam3dbody.vit_h
+    baseImage: ubuntu:22.04
+
+    directives:
+      preCopy:
+      # disable interactive frontend
+        - kind: ENV
+          value: DEBIAN_FRONTEND=noninteractive
+      # set workdir
+        - kind: WORKDIR
+          value: /opt/nuclio/sam3dbody
+      # install basic deps
+        - kind: RUN
+          value: apt-get update && apt-get -y install curl git python3 python3-pip python-is-python3 ffmpeg libsm6 libxext6 unzip && rm -rf /var/lib/apt/lists/*
+      # install sam deps
+        - kind: RUN
+          value: pip3 install torch torchvision torchaudio  opencv-python-headless pillow pyyaml --no-cache-dir
+        - kind: RUN
+          value: pip3 install pytorch-lightning pyrender yacs scikit-image einops timm dill pandas rich hydra-core hydra-submitit-launcher hydra-colorlog pyrootutils webdataset chump networkx==3.2.1 roma joblib seaborn wandb appdirs appnope ffmpeg cython jsonlines pytest loguru optree fvcore black pycocotools tensorboard huggingface_hub --no-cache-dir
+        - kind: RUN
+          value: pip3 install "git+https://github.com/facebookresearch/detectron2.git@a1ce2f9" --no-build-isolation --no-deps --no-cache-dir
+        - kind: RUN
+          value: curl -O https://dl.fbaipublicfiles.com/detectron2/ViTDet/COCO/cascade_mask_rcnn_vitdet_h/f328730692/model_final_f05665.pkl
+        - kind: RUN
+          value: curl -L "https://drive.usercontent.google.com/download?id=1tpjyKmAs8mL7cJ0DBQRxgQ385Gbl0pkY&export=download&authuser=0&confirm=t&uuid=24b2a0c9-404e-490c-855e-db44e9797ebb&at=AAINaIJKjdNDx86ziiNNwesMIlVT%3A1779958803978" -o sam-3d-body-vith.zip
+        # unpack archive
+        - kind: RUN
+          value: unzip sam-3d-body-vith.zip -d /opt/nuclio/
+
+  triggers:
+    myHttpTrigger:
+      numWorkers: 2
+      kind: 'http'
+      workerAvailabilityTimeoutMilliseconds: 10000
+      attributes:
+        maxRequestBodySize: 33554432 # 32MB
+
+  platform:
+    attributes:
+      restartPolicy:
+        name: always
+        maximumRetryCount: 3
+      mountMode: volume
